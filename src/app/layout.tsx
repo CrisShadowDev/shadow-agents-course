@@ -74,6 +74,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a href="/privacy">Privacy Policy</a>
             {" · "}
             <a href="/refunds">Billing &amp; Refunds</a>
+            {" · "}
+            <a href="mailto:criswebsdev@gmail.com">Support: criswebsdev@gmail.com</a>
           </footer>
         </div>
       </body>
