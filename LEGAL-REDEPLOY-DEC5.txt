@@ -1,0 +1,1 @@
+Redeploy trigger Dec 5, 2026: legal pass commit 74cccca1 was rate limited Dec 4. Marker only, no code changes.
